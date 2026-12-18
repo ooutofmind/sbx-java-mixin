@@ -1,0 +1,11 @@
+schemaVersion: "1"
+name: sbx-java-codex
+agent: codex
+workspace: .
+
+kits:
+  - docker.io/sbx/codex:latest
+  - docker.io/outofmind/sbx-mixin-java:25-jdk
+
+env:
+  JAVA_HOME: /opt/java/openjdk

@@ -1,0 +1,14 @@
+# syntax=docker/sandbox-kit:3
+schemaVersion: "3"
+kind: mixin
+displayName: Java JDK
+description: Eclipse Temurin JDK for Docker Sandboxes
+dockerfile: java.dockerfile
+
+args:
+  javaVersion:
+    default: "25"
+    pattern: '^(25|27)$'
+    buildArg: JDK_VERSION
+
+provides: ["java@${{ kit.args.javaVersion }}"]
